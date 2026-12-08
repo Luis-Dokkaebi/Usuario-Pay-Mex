@@ -61,9 +61,10 @@ main { outline: none; }
 .topbar.sub { display: grid; grid-template-columns: var(--tap) 1fr auto; align-items: center; gap: 8px; }
 .topbar.sub h1 { font-size: 1.05rem; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.logo-chip { width: 44px; height: 44px; border-radius: 12px; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden; flex: none; }
-/* El arte del logo tiene márgenes transparentes amplios: se amplía solo por CSS, sin alterar el archivo. */
-.logo-chip img { width: 145%; height: 145%; max-width: none; object-fit: contain; }
+.logo-chip { position: relative; width: 44px; height: 44px; border-radius: 12px; background: #fff; border: 1px solid var(--line); overflow: hidden; flex: none; }
+/* El arte del logo tiene márgenes transparentes amplios: se amplía solo por CSS, sin alterar el archivo.
+   Posición absoluta centrada: en grid, height:% se resolvía contra la pista y descentraba la imagen. */
+.logo-chip img { position: absolute; top: 50%; left: 50%; width: 145%; height: 145%; max-width: none; object-fit: contain; transform: translate(-50%, -50%); }
 .logo-chip.sm { width: 36px; height: 36px; border-radius: 10px; }
 .wordmark { font-weight: 800; letter-spacing: .14em; font-size: 1.05rem; color: var(--green-800); }
 .top-actions { display: flex; align-items: center; gap: 6px; }
