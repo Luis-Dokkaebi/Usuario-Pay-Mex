@@ -9,6 +9,12 @@ desde 360 px de ancho. Producción: **https://pay-mex-user.vercel.app**
 - Auditoría de sitios previos y matriz de reutilización: [`docs/AUDITORIA.md`](docs/AUDITORIA.md)
 - Evidencia (capturas HONOR + video): [`docs/evidencia/`](docs/evidencia/)
 
+## Portada N4
+
+La primera pantalla es la portada **Orquestación Semántica Recursiva Autoevolutiva · Nivel 4** (`public/n4/orquestacion-n4.js`,
+web component sin dependencias) con el enjambre de 33 agentes adaptado a este sitio y el panel para VC. La app sigue debajo,
+sin cambios. Fuente canónica: `Luis-Dokkaebi/Pay-Mex-deep-supplier` · `n4/orquestacion-n4.js`; no editar la copia.
+
 ## Arquitectura
 
 ```
