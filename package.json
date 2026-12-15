@@ -1,0 +1,14 @@
+{
+  "name": "pay-mex-user",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pay Mex — experiencia de usuario final (web app / PWA) para demo con inversionistas.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:rls": "bash supabase/tests/run-local.sh",
+    "serve": "python3 -m http.server 4173 --directory public",
+    "e2e": "node scripts/e2e-honor.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
